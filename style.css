@@ -1,0 +1,295 @@
+/* ==========================
+   GENERAL
+========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body
+
+/* Contact Section */
+.contact-box{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(24, 20, 20, 0.15);
+    animation:fadeInUp 1s ease;
+}
+
+.contact-box:hover{
+    transform:translateY(-8px);
+    transition:0.4s;
+}
+
+.contact-title{
+    text-align:center;
+    font-size:40px;
+    font-weight:bold;
+    color:#0d6efd;
+    margin-bottom:30px;
+    animation:zoomIn 1s ease;
+}
+
+.form-control{
+    border-radius:10px;
+    padding:12px;
+}
+
+.btn-contact{
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    width:100%;
+    transition:0.3s;
+}
+
+.btn-contact:hover{
+    background:#084298;
+    transform:scale(1.05);
+}
+
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes zoomIn{
+    from{
+        opacity:0;
+        transform:scale(0.5);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+body   {
+    background:#ece7e7
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    background:#0d6efd;
+    padding:12px 40px;
+}
+
+.navbar-brand{
+    display:flex;
+    align-items:center;
+    color:white !important;
+    font-size:34px;
+    font-weight:bold;
+}
+
+.navbar-brand img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    margin-right:15px;
+}
+
+.nav-link{
+    color:white !important;
+    font-size:18px;
+    margin-left:20px;
+}
+
+.nav-link:hover{
+    color:yellow !important;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+height:650px;
+
+background-image:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("../images/banner.jpg.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+color:white;
+}
+
+.hero h1{
+
+font-size:70px;
+font-weight:bold;
+}
+
+.hero p{
+
+font-size:28px;
+margin-top:20px;
+margin-bottom:30px;
+}
+
+.hero .btn{
+
+font-size:22px;
+padding:12px 35px;
+margin:10px;
+}
+
+/* ==========================
+   PRODUCTS
+========================== */
+
+.products{
+
+padding:80px 0;
+background:white;
+}
+
+.products h2{
+
+text-align:center;
+font-size:50px;
+margin-bottom:60px;
+font-weight:bold;
+}
+
+.product-container{
+display: flex;
+justify-content: center;
+gap:30px;
+}
+.product-card{
+    width:320px;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    overflow:hidden;
+    text-align:center;
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+.product-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product-card h3{
+    padding:20px;
+    font-size:28px;
+}
+.container{
+    max-width:1200px;
+}
+
+.card{
+    width: 320px;
+    min-height: 420px;
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card img{
+    width:100%;
+    height: 220px;
+    object-fit:cover;
+}
+
+.card-body{
+    text-align:center;
+    padding: 20px;
+}
+
+.card-body h4{
+    font-weight:bold;
+    color:#010d13;
+}
+
+.card-body p{
+    color:#666;
+}
+
+.card-body{
+
+padding:20px;
+text-align:center;
+}
+
+.card-title{
+
+font: size 30px;
+font-weight:bold;
+word-break: normal;
+overflow-wrap:break-word ;
+}
+
+.card-text{
+
+font: size 18px;
+line-height: 28px;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.btn-warning{
+
+font-size:20px;
+padding:10px 30px;
+border-radius:8px;
+}
+
+.btn-outline-light{
+
+font-size:20px;
+padding:10px 30px;
+border-radius:8px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+background:#0d6efd;
+color:white;
+text-align:center;
+padding:25px;
+font-size:18px;
+margin-top:60px;
+}
